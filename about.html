@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>About Us | AKJ International School</title>
+  <meta name="description" content="Learn about AKJ International School's history, vision, mission, and teaching philosophy. 25+ years of scholastic excellence in Thuckalay."/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#00236f",
+            "primary-container": "#1e3a8a",
+            "on-primary": "#ffffff",
+            "on-primary-container": "#90a8ff",
+            "primary-fixed": "#dce1ff",
+            "primary-fixed-dim": "#b6c4ff",
+            "on-primary-fixed": "#00164e",
+            "on-primary-fixed-variant": "#264191",
+            "secondary": "#855300",
+            "secondary-container": "#fea619",
+            "on-secondary": "#ffffff",
+            "on-secondary-container": "#684000",
+            "secondary-fixed": "#ffddb8",
+            "secondary-fixed-dim": "#ffb95f",
+            "on-secondary-fixed": "#2a1700",
+            "on-secondary-fixed-variant": "#653e00",
+            "tertiary": "#4b1c00",
+            "tertiary-container": "#6e2c00",
+            "on-tertiary": "#ffffff",
+            "on-tertiary-container": "#f39461",
+            "tertiary-fixed": "#ffdbcb",
+            "tertiary-fixed-dim": "#ffb691",
+            "on-tertiary-fixed": "#341100",
+            "on-tertiary-fixed-variant": "#773205",
+            "error": "#ba1a1a",
+            "error-container": "#ffdad6",
+            "on-error": "#ffffff",
+            "on-error-container": "#93000a",
+            "background": "#f7f9fb",
+            "on-background": "#191c1e",
+            "surface": "#f7f9fb",
+            "surface-dim": "#d8dadc",
+            "surface-bright": "#f7f9fb",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#f2f4f6",
+            "surface-container": "#eceef0",
+            "surface-container-high": "#e6e8ea",
+            "surface-container-highest": "#e0e3e5",
+            "surface-variant": "#e0e3e5",
+            "on-surface": "#191c1e",
+            "on-surface-variant": "#444651",
+            "outline": "#757682",
+            "outline-variant": "#c5c5d3",
+            "inverse-surface": "#2d3133",
+            "inverse-on-surface": "#eff1f3",
+            "inverse-primary": "#b6c4ff",
+            "surface-tint": "#4059aa",
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          fontFamily: {
+            "headline": ["Manrope"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24; }
+    .glass-panel { background: rgba(255,255,255,0.7); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); }
+    .lift-on-hover { transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+    .lift-on-hover:hover { transform: translateY(-4px); }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee 30s linear infinite;
+    }
+    body { min-height: 100dvh; }
+    body { min-height: 100dvh; }
+    #mobile-menu { transition: transform 0.3s ease; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)]">
+    <div class="max-w-7xl mx-auto px-6 md:px-8 flex items-center justify-between h-20">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="AKJ logo.png" alt="AKJ International School Logo" class="h-12 w-auto object-contain"/>
+      </a>
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="index.html">Home</a>
+        <a class="text-blue-900 border-b-2 border-amber-500 font-headline font-bold tracking-tight py-1" href="about.html">About</a>
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="academics.html">Academics</a>
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="admissions.html">Admissions</a>
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="contact.html">Contact</a>
+      </nav>
+      <!-- CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a href="admissions.html" class="hidden md:inline-flex bg-primary text-white px-6 py-2.5 rounded-full font-bold text-sm shadow-md hover:shadow-lg lift-on-hover">Apply Now</a>
+        <button id="menu-toggle" class="md:hidden p-2 text-blue-900" aria-label="Open menu">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-menu" class="fixed inset-y-0 left-0 w-80 z-[60] bg-white rounded-r-3xl shadow-2xl -translate-x-full" style="transition:transform 0.3s ease">
+    <div class="p-8">
+      <div class="flex items-center justify-between mb-10">
+        <span class="text-xl font-black text-blue-900 font-headline">AKJ International</span>
+        <button id="menu-close"><span class="material-symbols-outlined text-slate-500">close</span></button>
+      </div>
+      <nav class="space-y-2">
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="index.html"><span class="material-symbols-outlined">home</span> Home</a>
+        <a class="flex items-center gap-4 p-4 bg-blue-50 text-blue-900 rounded-full font-semibold" href="about.html"><span class="material-symbols-outlined">info</span> About</a>
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="academics.html"><span class="material-symbols-outlined">school</span> Academics</a>
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="admissions.html"><span class="material-symbols-outlined">edit_note</span> Admissions</a>
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="contact.html"><span class="material-symbols-outlined">mail</span> Contact</a>
+      </nav>
+      <a href="admissions.html" class="mt-8 block bg-gradient-to-r from-primary to-primary-container text-white text-center px-8 py-4 rounded-full font-bold shadow-lg">Apply Now</a>
+    </div>
+  </div>
+  <div id="menu-overlay" class="fixed inset-0 z-[55] bg-black/30 hidden"></div>
+
+  <main class="max-w-7xl mx-auto px-6 md:px-8 pt-16">
+    <!-- Hero Section -->
+    <section class="relative mb-16 md:mb-32">
+      <div class="grid md:grid-cols-12 gap-8 md:gap-12 items-center">
+        <div class="md:col-span-7">
+          <span class="text-amber-600 font-bold tracking-[0.2em] uppercase mb-4 block text-sm">About Our Institution</span>
+          <h1 class="text-4xl md:text-6xl font-headline font-extrabold text-primary leading-tight tracking-tight mb-8">
+            The Scholastic Horizon<br/>Starts Here.
+          </h1>
+          <p class="text-slate-600 max-w-xl leading-relaxed mb-10 text-lg">
+            Founded on the principles of academic rigor and empathetic leadership, AKJ International School serves as a beacon of modern education. We blend traditional values with futuristic methodologies to prepare students for a globalized world.
+          </p>
+          <a href="academics.html" class="inline-block bg-gradient-to-r from-primary to-primary-container text-white px-8 py-4 rounded-full font-semibold shadow-lg lift-on-hover transition-all">
+            Explore Curriculum
+          </a>
+        </div>
+        <div class="md:col-span-5 relative">
+          <div class="rounded-xl overflow-hidden shadow-2xl rotate-1 md:rotate-3 transform hover:rotate-0 transition-transform duration-500">
+            <img alt="AKJ School Architecture" class="w-full h-[300px] md:h-[500px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHRYGvIhtPh6p7P0u2aEAQb4fWry_IiX7KlC2gDdXRXdyXAIL2jvNeaSpOeX9wp9nWeqqP-TTV_6Ol1VHce3GamlGF42Yv1wtiDQKrRLwtPSwS_eM-vbcbNlNVfhbWbsKKCNyl9Ypl64iVm855NrdlE4I48fm1RRy8QS9fwlT6dAVVS85gmcVDSG5wX-iSIDJrmxm-1vvc3clEOfujlikiSYjdNvZdGRDnkC4kYrTP6ma2Vh_WP2CISqP5PhJiuCr8qlPY0bET3qA"/>
+          </div>
+          <div class="absolute -bottom-10 -left-10 bg-secondary-container p-8 rounded-xl shadow-xl hidden md:block">
+            <div class="text-4xl font-headline font-black text-primary">25+</div>
+            <div class="text-sm font-label text-primary/80 uppercase tracking-tighter">Years of Excellence</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision & Mission Bento Grid -->
+    <section class="mb-16 md:mb-32">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="md:col-span-2 bg-surface-container-low p-6 md:p-12 rounded-xl border border-outline-variant/15 flex flex-col justify-between">
+          <div>
+            <span class="material-symbols-outlined text-4xl text-amber-600 mb-6 block">visibility</span>
+            <h2 class="text-3xl md:text-4xl font-headline font-bold text-primary mb-6">Our Vision</h2>
+            <p class="text-on-surface-variant max-w-lg leading-relaxed text-lg">
+              To redefine the boundaries of international education by fostering a culture where intellectual curiosity meets compassionate action, creating world-ready leaders who are as kind as they are capable.
+            </p>
+          </div>
+        </div>
+        <div class="bg-primary text-white p-6 md:p-12 rounded-xl flex flex-col justify-between">
+          <div>
+            <span class="material-symbols-outlined text-4xl text-amber-400 mb-6 block">rocket_launch</span>
+            <h2 class="text-3xl font-headline font-bold mb-6">Our Mission</h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              We provide a rigorous bilingual environment that nurtures self-discipline, creativity, and critical thinking through personalized learning paths.
+            </p>
+          </div>
+        </div>
+        <!-- Motto -->
+        <div class="md:col-span-3 bg-surface-container-lowest p-8 md:p-16 rounded-xl border border-outline-variant/15 text-center relative overflow-hidden">
+          <div class="relative z-10">
+            <span class="text-amber-600 font-bold uppercase tracking-widest mb-4 block text-sm">Our Guiding Motto</span>
+            <h3 class="text-3xl md:text-5xl font-headline font-extrabold text-primary mb-8 italic tracking-tighter">"Sapientia, Virtus, Veritas"</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 max-w-4xl mx-auto">
+              <div>
+                <div class="text-xl font-bold text-primary mb-2">Wisdom</div>
+                <p class="text-sm text-slate-500">Beyond knowledge, we cultivate the discernment to apply what is learned for the greater good.</p>
+              </div>
+              <div>
+                <div class="text-xl font-bold text-primary mb-2">Virtue</div>
+                <p class="text-sm text-slate-500">Integrity and ethical behavior are the foundation of every interaction on our campus.</p>
+              </div>
+              <div>
+                <div class="text-xl font-bold text-primary mb-2">Truth</div>
+                <p class="text-sm text-slate-500">A commitment to intellectual honesty and the pursuit of evidence-based discovery.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaching Philosophy -->
+    <section class="mb-16 md:mb-32 py-12 md:py-20 px-6 md:px-12 bg-primary rounded-xl overflow-hidden relative">
+      <div class="absolute top-0 right-0 w-1/3 h-full opacity-10">
+        <img alt="Books background" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeYx-r5RbZrilp1FKav9kPc6diKokrHFDoAoM9timIfu2thCbFpWhHEOACE3fgbmZCP3aIF8WfwaUIRHj_RuXPji5iSkHNLVhAAODlYCvquz2CFWJE5JPIzvqpwQn2d1MQnn2bbl5umnLDRRIxyxnm3E_idOiiD_nrejakcnqegaVbN5e3OI1-TUNp3RFZXfrSbOo57WHg3MT0LHSNNT6tWH2YD3bSEHDPUJXibLfQQnC1VbTEXqNSPJJPp3VNo5_6gLoNFBMM5QA"/>
+      </div>
+      <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
+        <div>
+          <h2 class="text-4xl md:text-5xl font-headline font-bold text-white mb-8">Teaching Philosophy</h2>
+          <div class="space-y-8">
+            <div class="flex gap-6">
+              <div class="w-12 h-12 bg-amber-500/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-amber-400">child_care</span>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold text-white mb-2">Montessori Evolution</h4>
+                <p class="text-slate-300 leading-relaxed">Our elementary years leverage a modernized Montessori framework, encouraging independence and self-directed discovery within a structured global curriculum.</p>
+              </div>
+            </div>
+            <div class="flex gap-6">
+              <div class="w-12 h-12 bg-amber-500/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-amber-400">center_focus_strong</span>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold text-white mb-2">Child-Centered Learning</h4>
+                <p class="text-slate-300 leading-relaxed">Every student is the architect of their education. We facilitate individual learning styles through diverse pedagogical tools and tech integration.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <img alt="Students in classroom" class="rounded-xl h-48 md:h-64 w-full object-cover shadow-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8AGWyKuO_RfoUpWJqYpWvoPeK-dqFkYYqFh-QHEqeM2p2BHqnRlRbaBrkCy0TNqscM8E_C9siPvSotmiMHFqrap-epWfxy1MGaFf-JTqPBgZA6Vrsmlpi96wIXu9mOnTby0o9w-ZD2vdrEeTiZvnrCqmMOnhp0nyrFBrblXhKcAeLVrZTDhodUpwdbnUZKEAY48yQ2Hrc3xLpW9Ew2Ydfw_J9_cLALktrjZfBBBM2LEGpm-VGn83eckcflr9Iu52zyATF8NZ5mq8"/>
+          <img alt="Teacher assisting student" class="rounded-xl h-48 md:h-64 w-full object-cover shadow-xl md:mt-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh1QwEwwEEIJyOf7cYNQcikFgv41N7Ev_WwMelGi4v08ZJQejeCVocgSvwWNNFC5l9W_Y8jcA7KR7bjCmoY8rAWuR5O5W77yfdl1IjuRwsnN-7zf344JQXrS7JNHibh_mrrNKnPU5yaHWPhz2picoENZ1TxFbLzsA8CXf0d81YMFiahnTWCcWZ3muqUg71IrOGRNkKiknYiSI5j_7zGrz0dwQR2WJpEfhy1ugyNs7qftvTtfZwzyfizdL957FGaMFJV2ovsk-Ffss"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="mb-32">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-headline font-bold text-primary">Why Choose AKJ International?</h2>
+        <div class="w-24 h-1 bg-amber-500 mx-auto mt-4 rounded-full"></div>
+      </div>
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-amber-500/30 transition-all group lift-on-hover">
+          <div class="w-14 h-14 bg-white rounded-full shadow-sm flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+            <span class="material-symbols-outlined text-primary group-hover:text-white transition-colors">groups</span>
+          </div>
+          <h5 class="text-xl font-bold text-primary mb-3">Intimate Class Sizes</h5>
+          <p class="text-sm text-slate-600 leading-relaxed">A 1:12 teacher-student ratio ensures your child receives the personalized attention required for holistic development.</p>
+        </div>
+        <div class="bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-amber-500/30 transition-all group lift-on-hover">
+          <div class="w-14 h-14 bg-white rounded-full shadow-sm flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+            <span class="material-symbols-outlined text-primary group-hover:text-white transition-colors">import_contacts</span>
+          </div>
+          <h5 class="text-xl font-bold text-primary mb-3">Global Curriculum</h5>
+          <p class="text-sm text-slate-600 leading-relaxed">Integrated IB-aligned standards combined with STEM and Arts focus for a well-rounded academic foundation.</p>
+        </div>
+        <div class="bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-amber-500/30 transition-all group lift-on-hover">
+          <div class="w-14 h-14 bg-white rounded-full shadow-sm flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+            <span class="material-symbols-outlined text-primary group-hover:text-white transition-colors">workspace_premium</span>
+          </div>
+          <h5 class="text-xl font-bold text-primary mb-3">Expert Faculty</h5>
+          <p class="text-sm text-slate-600 leading-relaxed">100% of our teaching staff hold advanced degrees and are certified in international pedagogical methods.</p>
+        </div>
+        <div class="bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-amber-500/30 transition-all group lift-on-hover">
+          <div class="w-14 h-14 bg-white rounded-full shadow-sm flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+            <span class="material-symbols-outlined text-primary group-hover:text-white transition-colors">trending_up</span>
+          </div>
+          <h5 class="text-xl font-bold text-primary mb-3">Future-Ready</h5>
+          <p class="text-sm text-slate-600 leading-relaxed">Beyond textbooks: coding, public speaking, and environmental ethics are core components of our program.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Join -->
+    <section class="mb-32">
+      <div class="bg-surface-container-lowest p-12 rounded-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)] flex flex-col md:flex-row items-center gap-12 border border-outline-variant/15">
+        <div class="shrink-0 w-24 h-24 bg-secondary-container rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings:'FILL' 1">school</span>
+        </div>
+        <div class="grow">
+          <h3 class="text-2xl font-headline font-bold text-primary mb-2">Ready to join the AKJ Family?</h3>
+          <p class="text-slate-600">Applications for the next academic year are now open. Visit our portal to start your journey.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-surface-variant text-primary text-xs font-bold rounded-full">LIMITED SEATS</span>
+            <span class="px-3 py-1 bg-surface-variant text-primary text-xs font-bold rounded-full">SCHOLARSHIPS AVAILABLE</span>
+          </div>
+        </div>
+        <div class="shrink-0">
+          <a href="admissions.html" class="bg-primary text-white px-10 py-4 rounded-full font-bold shadow-lg hover:shadow-primary/30 transition-all inline-block">Apply Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-slate-50 w-full rounded-t-[3rem] mt-12">
+    <div class="max-w-7xl mx-auto py-16 px-6 md:px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+      <div class="md:col-span-1">
+        <span class="font-headline font-black text-2xl text-blue-900 mb-6 block uppercase tracking-tighter">AKJ International</span>
+        <p class="text-slate-500 text-sm leading-relaxed mb-6">Nurturing Minds, Building Futures. We offer quality education, fun filled and engaging to empower young minds.</p>
+        <div class="flex flex-col gap-3">
+          <a href="mailto:info@akjinternationalschool.info" class="flex items-center gap-2 text-slate-600 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-sm">mail</span>
+            <span class="text-sm">info@akjinternationalschool.info</span>
+          </a>
+          <a href="tel:+919952331328" class="flex items-center gap-2 text-slate-600 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-sm">call</span>
+            <span class="text-sm">+91 9952331328 | +91 8072590214</span>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-bold text-blue-900 mb-6 uppercase text-xs tracking-widest">Quick Links</h4>
+        <ul class="space-y-4">
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="index.html">Home</a></li>
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="academics.html">Academics</a></li>
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="admissions.html">Admissions</a></li>
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-blue-900 mb-6 uppercase text-xs tracking-widest">Legal</h4>
+        <ul class="space-y-4">
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="#">Privacy Policy</a></li>
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="#">Terms of Service</a></li>
+        </ul>
+        <div class="mt-6">
+          <h4 class="font-bold text-blue-900 mb-4 uppercase text-xs tracking-widest">Visit Us</h4>
+          <address class="not-italic text-sm text-slate-600 leading-relaxed">Kumaracoil Junction,<br/>Thuckalay, Kanyakumari Dist,<br/>Tamil Nadu, India.</address>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-bold text-blue-900 mb-6 uppercase text-xs tracking-widest">Admissions</h4>
+        <a href="admissions.html" class="inline-block bg-primary text-white px-8 py-3 rounded-full font-bold text-sm shadow-md hover:shadow-lg transition-all">Submit Application</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 md:px-8 py-8 border-t border-outline-variant/10 text-center">
+      <p class="font-body text-sm leading-relaxed text-slate-500">© 2026 AKJ International School. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const close = document.getElementById('menu-close');
+    const menu = document.getElementById('mobile-menu');
+    const overlay = document.getElementById('menu-overlay');
+    function openMenu() { menu.classList.remove('-translate-x-full'); overlay.classList.remove('hidden'); }
+    function closeMenu() { menu.classList.add('-translate-x-full'); overlay.classList.add('hidden'); }
+    toggle.addEventListener('click', openMenu);
+    close.addEventListener('click', closeMenu);
+    overlay.addEventListener('click', closeMenu);
+  </script>
+</body>
+</html>

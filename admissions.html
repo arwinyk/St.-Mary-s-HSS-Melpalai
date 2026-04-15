@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Admissions | AKJ International School</title>
+  <meta name="description" content="Apply to AKJ International School for 2026-2027. Online application portal, key deadlines, requirements, and admissions process."/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#00236f",
+            "primary-container": "#1e3a8a",
+            "on-primary": "#ffffff",
+            "on-primary-container": "#90a8ff",
+            "primary-fixed": "#dce1ff",
+            "primary-fixed-dim": "#b6c4ff",
+            "on-primary-fixed": "#00164e",
+            "on-primary-fixed-variant": "#264191",
+            "secondary": "#855300",
+            "secondary-container": "#fea619",
+            "on-secondary": "#ffffff",
+            "on-secondary-container": "#684000",
+            "secondary-fixed": "#ffddb8",
+            "secondary-fixed-dim": "#ffb95f",
+            "on-secondary-fixed": "#2a1700",
+            "on-secondary-fixed-variant": "#653e00",
+            "tertiary": "#4b1c00",
+            "tertiary-container": "#6e2c00",
+            "on-tertiary": "#ffffff",
+            "on-tertiary-container": "#f39461",
+            "tertiary-fixed": "#ffdbcb",
+            "tertiary-fixed-dim": "#ffb691",
+            "on-tertiary-fixed": "#341100",
+            "on-tertiary-fixed-variant": "#773205",
+            "error": "#ba1a1a",
+            "error-container": "#ffdad6",
+            "on-error": "#ffffff",
+            "on-error-container": "#93000a",
+            "background": "#f7f9fb",
+            "on-background": "#191c1e",
+            "surface": "#f7f9fb",
+            "surface-dim": "#d8dadc",
+            "surface-bright": "#f7f9fb",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#f2f4f6",
+            "surface-container": "#eceef0",
+            "surface-container-high": "#e6e8ea",
+            "surface-container-highest": "#e0e3e5",
+            "surface-variant": "#e0e3e5",
+            "on-surface": "#191c1e",
+            "on-surface-variant": "#444651",
+            "outline": "#757682",
+            "outline-variant": "#c5c5d3",
+            "inverse-surface": "#2d3133",
+            "inverse-on-surface": "#eff1f3",
+            "inverse-primary": "#b6c4ff",
+            "surface-tint": "#4059aa",
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          fontFamily: {
+            "headline": ["Manrope"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24; }
+    .lift-on-hover { transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+    .lift-on-hover:hover { transform: translateY(-4px); }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee 30s linear infinite;
+    }
+    body { min-height: 100dvh; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)]">
+    <div class="max-w-7xl mx-auto px-6 md:px-8 flex items-center justify-between h-20">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="AKJ logo.png" alt="AKJ International School Logo" class="h-12 w-auto object-contain"/>
+      </a>
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="index.html">Home</a>
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="about.html">About</a>
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="academics.html">Academics</a>
+        <a class="text-blue-900 border-b-2 border-amber-500 font-headline font-bold tracking-tight py-1" href="admissions.html">Admissions</a>
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="contact.html">Contact</a>
+      </nav>
+      <!-- CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a href="admissions.html" class="hidden md:inline-flex bg-primary text-white px-6 py-2.5 rounded-full font-bold text-sm shadow-md hover:shadow-lg lift-on-hover px-8">Apply Now</a>
+        <button id="menu-toggle" class="md:hidden p-2 text-blue-900" aria-label="Open menu">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-menu" class="fixed inset-y-0 left-0 w-80 z-[60] bg-white rounded-r-3xl shadow-2xl -translate-x-full" style="transition:transform 0.3s ease">
+    <div class="p-8">
+      <div class="flex items-center justify-between mb-10">
+        <span class="text-xl font-black text-blue-900 font-headline">AKJ International</span>
+        <button id="menu-close"><span class="material-symbols-outlined text-slate-500">close</span></button>
+      </div>
+      <nav class="space-y-2">
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="index.html"><span class="material-symbols-outlined">home</span> Home</a>
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="about.html"><span class="material-symbols-outlined">info</span> About</a>
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="academics.html"><span class="material-symbols-outlined">school</span> Academics</a>
+        <a class="flex items-center gap-4 p-4 bg-blue-50 text-blue-900 rounded-full font-semibold" href="admissions.html"><span class="material-symbols-outlined">edit_note</span> Admissions</a>
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="contact.html"><span class="material-symbols-outlined">mail</span> Contact</a>
+      </nav>
+      <a href="admissions.html" class="mt-8 block bg-gradient-to-r from-primary to-primary-container text-white text-center px-8 py-4 rounded-full font-bold shadow-lg">Apply Now</a>
+    </div>
+  </div>
+  <div id="menu-overlay" class="fixed inset-0 z-[55] bg-black/30 hidden"></div>
+
+  <main class="relative">
+    <!-- Hero Section -->
+    <section class="relative aspect-video md:aspect-auto md:min-h-[620px] flex items-start overflow-hidden">
+      <div class="absolute inset-0 z-0 bg-[#00133b]">
+        <!-- Video plays clean — no blur, no brightness filter -->
+        <video autoplay loop muted playsinline class="w-full h-full object-contain md:object-cover" aria-hidden="true">
+          <source src="admission.mp4" type="video/mp4"/>
+        </video>
+        <!-- Top-only gradient: dark top (page text readable) → transparent bottom (video text visible) -->
+        <div class="absolute inset-0" style="background: linear-gradient(to bottom, rgba(0,23,71,0.96) 0%, rgba(0,23,71,0.7) 40%, rgba(0,23,71,0.1) 75%, rgba(0,0,0,0) 100%);"></div>
+      </div>
+      <!-- Page text sits at top of section, centered above video text -->
+      <div class="max-w-7xl mx-auto px-6 md:px-8 relative z-10 w-full pt-10 md:pt-32 pb-12 md:pb-16 flex flex-col items-center text-center">
+        <div class="max-w-2xl">
+          <h1 class="font-headline text-4xl md:text-5xl font-extrabold text-white leading-tight tracking-tighter mb-4">Admissions</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- Info Bento Grid -->
+    <section class="max-w-7xl mx-auto px-6 md:px-8 -mt-12 md:-mt-24 relative z-20">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Deadlines -->
+        <div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)] hover:-translate-y-1 transition-all duration-300">
+          <div class="w-12 h-12 bg-primary-fixed rounded-xl flex items-center justify-center mb-6 text-primary">
+            <span class="material-symbols-outlined">calendar_today</span>
+          </div>
+          <h3 class="font-headline text-xl font-bold text-primary mb-3">Key Deadlines</h3>
+          <div class="space-y-4">
+            <div class="flex justify-between items-center">
+              <span class="text-on-surface-variant font-medium">Early Action</span>
+              <span class="text-primary font-bold">Nov 15, 2025</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-on-surface-variant font-medium">Regular Decision</span>
+              <span class="text-primary font-bold">Jan 20, 2026</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-on-surface-variant font-medium">Late Enrollment</span>
+              <span class="text-primary font-bold">Mar 30, 2026</span>
+            </div>
+          </div>
+        </div>
+        <!-- Requirements -->
+        <div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)] hover:-translate-y-1 transition-all duration-300">
+          <div class="w-12 h-12 bg-tertiary-fixed rounded-xl flex items-center justify-center mb-6 text-on-tertiary-fixed-variant">
+            <span class="material-symbols-outlined">verified</span>
+          </div>
+          <h3 class="font-headline text-xl font-bold text-primary mb-3">Core Requirements</h3>
+          <ul class="text-on-surface-variant space-y-2 text-sm">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span> Academic Transcripts (Last 2 years)</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span> Passport Sized Photographs</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span> Recommendation Letters</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span> Birth Certificate Copy</li>
+          </ul>
+        </div>
+        <!-- Assistance -->
+        <div class="bg-primary p-6 md:p-8 rounded-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)] hover:-translate-y-1 transition-all duration-300 text-white">
+          <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center mb-6 text-secondary-container">
+            <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">support_agent</span>
+          </div>
+          <h3 class="font-headline text-xl font-bold mb-3">Need Assistance?</h3>
+          <p class="text-blue-100/70 text-sm mb-6">Our admissions counselors are available for personalized virtual tours and Q&A sessions.</p>
+          <a class="inline-flex items-center gap-2 text-secondary-container font-bold hover:underline" href="contact.html">
+            Book a Session <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Application Form -->
+    <section id="apply-form" class="max-w-5xl mx-auto px-6 md:px-8 py-12 md:py-24">
+      <div class="bg-surface-container-lowest rounded-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)] p-6 md:p-16 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+        <!-- Form Title -->
+        <div class="relative z-10 mb-10">
+          <h2 class="font-headline text-3xl md:text-4xl font-extrabold text-primary mb-1">Admission Form</h2>
+          <p class="text-on-surface-variant text-sm">Please fill out all required information below.</p>
+        </div>
+        <form id="applicationForm" class="space-y-9 relative z-10">
+
+          <!-- Row 1: First & Last Name -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="relative group">
+              <label class="block text-sm font-semibold text-on-surface mb-2" for="first_name">First name *</label>
+              <input class="w-full bg-transparent border-b-2 border-outline-variant py-3 text-on-surface placeholder-outline focus:outline-none focus:border-primary transition-all duration-300" id="first_name" placeholder="Student's first name" required type="text"/>
+              <div class="absolute bottom-0 left-0 w-0 h-[2px] bg-primary group-focus-within:w-full transition-all duration-500"></div>
+            </div>
+            <div class="relative group">
+              <label class="block text-sm font-semibold text-on-surface mb-2" for="last_name">Last name *</label>
+              <input class="w-full bg-transparent border-b-2 border-outline-variant py-3 text-on-surface placeholder-outline focus:outline-none focus:border-primary transition-all duration-300" id="last_name" placeholder="Student's last name" required type="text"/>
+              <div class="absolute bottom-0 left-0 w-0 h-[2px] bg-primary group-focus-within:w-full transition-all duration-500"></div>
+            </div>
+          </div>
+
+          <!-- Row 2: Email -->
+          <div class="relative group">
+            <label class="block text-sm font-semibold text-on-surface mb-2" for="email">Email address *</label>
+            <input class="w-full bg-transparent border-b-2 border-outline-variant py-3 text-on-surface placeholder-outline focus:outline-none focus:border-primary transition-all duration-300" id="email" placeholder="Enter your email" required type="email"/>
+            <div class="absolute bottom-0 left-0 w-0 h-[2px] bg-primary group-focus-within:w-full transition-all duration-500"></div>
+          </div>
+
+          <!-- Row 3: Phone with India flag -->
+          <div>
+            <label class="block text-sm font-semibold text-on-surface mb-2">Phone number *</label>
+            <div class="flex items-center border-b-2 border-outline-variant focus-within:border-primary transition-all duration-300 py-3 gap-3">
+              <div class="flex items-center gap-1.5 shrink-0 select-none cursor-pointer">
+                <span class="text-xl leading-none">🇮🇳</span>
+                <span class="text-sm text-on-surface-variant font-medium">+91</span>
+                <span class="material-symbols-outlined text-outline" style="font-size:18px">expand_more</span>
+              </div>
+              <div class="w-px h-5 bg-outline-variant shrink-0"></div>
+              <input class="flex-1 bg-transparent border-none focus:outline-none focus:ring-0 text-on-surface placeholder-outline text-sm" id="phone" placeholder="Enter your phone number" required type="tel"/>
+            </div>
+          </div>
+
+          <!-- Row 4: Date of Birth -->
+          <div>
+            <label class="block text-sm font-semibold text-on-surface mb-3">Date of Birth *</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              <div>
+                <label class="block text-xs text-on-surface-variant mb-2">Day</label>
+                <select id="dob_day" required class="w-full bg-transparent border-b-2 border-outline-variant py-3 text-on-surface appearance-none focus:outline-none focus:border-primary transition-all duration-300 text-sm">
+                  <option disabled selected value="">Day</option>
+                </select>
+              </div>
+              <div class="relative">
+                <label class="block text-xs text-on-surface-variant mb-2">Month</label>
+                <select id="dob_month" required class="w-full bg-transparent border-b-2 border-outline-variant py-3 text-on-surface appearance-none focus:outline-none focus:border-primary transition-all duration-300 text-sm">
+                  <option disabled selected value="">Month</option>
+                  <option value="1">January</option><option value="2">February</option><option value="3">March</option>
+                  <option value="4">April</option><option value="5">May</option><option value="6">June</option>
+                  <option value="7">July</option><option value="8">August</option><option value="9">September</option>
+                  <option value="10">October</option><option value="11">November</option><option value="12">December</option>
+                </select>
+                <div class="absolute right-0 bottom-3 pointer-events-none"><span class="material-symbols-outlined text-outline" style="font-size:18px">expand_more</span></div>
+              </div>
+              <div>
+                <label class="block text-xs text-on-surface-variant mb-2">Year</label>
+                <select id="dob_year" required class="w-full bg-transparent border-b-2 border-outline-variant py-3 text-on-surface appearance-none focus:outline-none focus:border-primary transition-all duration-300 text-sm">
+                  <option disabled selected value="">Year</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 5: Class -->
+          <div class="relative">
+            <label class="block text-sm font-semibold text-on-surface mb-2" for="grade">Class *</label>
+            <select id="grade" required class="w-full bg-transparent border-b-2 border-outline-variant py-3 text-on-surface appearance-none focus:outline-none focus:border-primary transition-all duration-300 text-sm">
+              <option disabled selected value="">Choose class</option>
+              <option value="pre-kg">Pre-KG</option><option value="lkg">LKG</option><option value="ukg">UKG</option>
+              <option value="1">Class 1</option><option value="2">Class 2</option><option value="3">Class 3</option>
+              <option value="4">Class 4</option><option value="5">Class 5</option><option value="6">Class 6</option>
+              <option value="7">Class 7</option><option value="8">Class 8</option><option value="9">Class 9</option>
+              <option value="10">Class 10</option><option value="11">Class 11</option><option value="12">Class 12</option>
+            </select>
+            <div class="absolute right-0 bottom-3 pointer-events-none"><span class="material-symbols-outlined text-outline" style="font-size:18px">expand_more</span></div>
+          </div>
+
+          <!-- Row 6: Address -->
+          <div class="relative group">
+            <label class="block text-sm font-semibold text-on-surface mb-2" for="address">Address *</label>
+            <textarea id="address" required rows="2" class="w-full bg-transparent border-b-2 border-outline-variant py-3 text-on-surface focus:outline-none focus:border-primary transition-all duration-300 resize-none"></textarea>
+            <div class="absolute bottom-0 left-0 w-0 h-[2px] bg-primary group-focus-within:w-full transition-all duration-500"></div>
+          </div>
+
+          <!-- Row 7: Student's Photo -->
+          <div>
+            <label class="block text-sm font-semibold text-on-surface mb-3">Student's Photo *</label>
+            <div class="flex items-center gap-4 flex-wrap">
+              <label for="photo" class="cursor-pointer">
+                <input accept="image/*" class="hidden" id="photo" type="file"/>
+                <div class="inline-flex items-center gap-2 bg-primary text-white px-6 py-3 rounded-lg font-semibold text-sm hover:bg-primary-container transition-colors shadow-sm">
+                  <span class="font-bold text-base leading-none">+</span> Upload Image
+                </div>
+              </label>
+              <span id="photo-name" class="text-sm text-on-surface-variant italic">No file chosen</span>
+            </div>
+            <p class="text-xs text-outline mt-2">JPG or PNG format, Max. 2MB</p>
+          </div>
+
+          <!-- Submit -->
+          <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-6 border-t border-outline-variant/20">
+            <div class="flex items-center gap-2 text-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-secondary text-base">info</span>
+              <span>A confirmation email will be sent upon submission.</span>
+            </div>
+            <button class="w-full md:w-auto px-12 py-4 bg-gradient-to-r from-primary to-primary-container text-white font-bold rounded-full shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-3" type="submit">
+              Submit Application
+              <span class="material-symbols-outlined">send</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Success Message -->
+        <div id="successMsg" class="hidden text-center py-20">
+          <div class="w-24 h-24 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+            <span class="material-symbols-outlined text-green-600 text-5xl" style="font-variation-settings:'FILL' 1">check_circle</span>
+          </div>
+          <h3 class="font-headline text-3xl font-bold text-primary mb-4">Application Submitted!</h3>
+          <p class="text-on-surface-variant">Thank you for applying to AKJ International School. Our admissions team will contact you within 2 business days.</p>
+          <a href="index.html" class="mt-8 inline-flex items-center gap-2 bg-primary text-white px-8 py-4 rounded-full font-bold">Back to Home</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campus Life Preview -->
+    <section class="max-w-7xl mx-auto px-6 md:px-8 py-20 overflow-hidden">
+      <div class="flex flex-col md:flex-row gap-12 items-center">
+        <div class="w-full md:w-1/2 relative">
+          <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl relative z-10">
+            <img alt="Students collaborating in science lab" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBewg65CdcDD6Di-ZPm7W5OS4AQ_g86f9BR7oo-5JcuIu0yECB5yXFQ9N3l7KuWx3g_Dr4wqUHU4Ky2326q4v4i09PUTrgZs7ly3iN_un3yPAjHlbvvBab2ofu_qbmBrMvtVbGFdnH0Ls1p6xOX4kV4mIxd0rPEAWLvY_pVn78-bTkUpGPe44jwE_h4aRqFiDXkNKJMK2vQrBrN-grije85zzIUKWbcRkdINZYuw59t15c8z66Tb0YwQ3z3EDqmDAD7umB1Rnua1C0"/>
+          </div>
+          <div class="absolute -bottom-10 -right-10 w-2/3 aspect-square rounded-xl overflow-hidden shadow-2xl z-0 border-[12px] border-surface">
+            <img alt="Student playing violin in music hall" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6mGXKTGQvLrUnU__LKl2THv01EbwLnx9tmGYwOTeDQAlS3Dv3_fPpiW1y2E9hkC_LuTmHdzlZxHZwcKM3R-Vw_oTl9iQLsG5q5zMOhnrHrVPFBtGJwcfe1eFti1UHFJYLLtALzYM9C97BGUDEjwHleoY4HspwoYP7xUwaPQZ6b_jbg-JIfZWmahjqIoRGlFzl9900vm8jnuPcemUf9EFaiAtecX-XZt58ZOtI4Ep89CKQ1ca2k8OY0OIl2JYJjy-6ywvOQ2xZ44c"/>
+          </div>
+        </div>
+        <div class="w-full md:w-1/2 md:pl-16">
+          <h2 class="font-headline text-4xl md:text-5xl font-extrabold text-primary mb-8 tracking-tighter leading-tight">Beyond the<br/>Classroom.</h2>
+          <p class="text-on-surface-variant text-lg leading-relaxed mb-8">At AKJ International, we believe education is a holistic journey. From world-class athletics to state-of-the-art creative arts facilities, our campus is a thriving ecosystem designed to discover and nurture every student's unique potential.</p>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="p-6 bg-surface-container rounded-xl">
+              <h5 class="text-primary font-bold text-3xl mb-1 tracking-tighter">40+</h5>
+              <p class="text-[0.7rem] uppercase font-bold text-on-surface-variant tracking-widest">Co-Curriculars</p>
+            </div>
+            <div class="p-6 bg-surface-container rounded-xl">
+              <h5 class="text-primary font-bold text-3xl mb-1 tracking-tighter">12:1</h5>
+              <p class="text-[0.7rem] uppercase font-bold text-on-surface-variant tracking-widest">Student Ratio</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-50 w-full rounded-t-[3rem] mt-4">
+    <div class="w-full py-16 px-6 md:px-8 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+      <div>
+        <h3 class="font-headline font-black text-blue-900 text-2xl mb-6 uppercase">AKJ International</h3>
+        <p class="text-sm leading-relaxed text-slate-600 mb-6">Nurturing Minds, Building Futures. We offer quality education, fun filled and engaging to empower young minds.</p>
+        <div class="flex flex-col gap-3">
+          <a href="mailto:info@akjinternationalschool.info" class="flex items-center gap-2 text-slate-600 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-sm">mail</span>
+            <span class="text-sm">info@akjinternationalschool.info</span>
+          </a>
+          <a href="tel:+919952331328" class="flex items-center gap-2 text-slate-600 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-sm">call</span>
+            <span class="text-sm">+91 9952331328 | +91 8072590214</span>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-headline font-bold text-primary mb-6 uppercase text-xs tracking-widest">Quick Links</h4>
+        <ul class="space-y-4 text-sm">
+          <li><a class="text-slate-600 hover:text-blue-700 underline transition-colors" href="index.html">Home</a></li>
+          <li><a class="text-slate-600 hover:text-blue-700 underline transition-colors" href="about.html">About</a></li>
+          <li><a class="text-slate-600 hover:text-blue-700 underline transition-colors" href="academics.html">Academics</a></li>
+          <li><a class="text-slate-600 hover:text-blue-700 underline transition-colors" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-headline font-bold text-primary mb-6 uppercase text-xs tracking-widest">Legal</h4>
+        <ul class="space-y-4 text-sm">
+          <li><a class="text-slate-600 hover:text-blue-700 underline transition-colors" href="#">Privacy Policy</a></li>
+          <li><a class="text-slate-600 hover:text-blue-700 underline transition-colors" href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-headline font-bold text-primary mb-6 uppercase text-xs tracking-widest">Visit Us</h4>
+        <address class="not-italic text-slate-600 text-sm leading-relaxed">
+          Kumaracoil Junction,<br/>Thuckalay, Kanyakumari Dist,<br/>Tamil Nadu, India.
+        </address>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 md:px-8 py-8 border-t border-outline-variant/10 text-center">
+      <p class="font-body text-sm leading-relaxed text-slate-500">© 2026 AKJ International School. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const close = document.getElementById('menu-close');
+    const menu = document.getElementById('mobile-menu');
+    const overlay = document.getElementById('menu-overlay');
+    function openMenu() { menu.classList.remove('-translate-x-full'); overlay.classList.remove('hidden'); }
+    function closeMenu() { menu.classList.add('-translate-x-full'); overlay.classList.add('hidden'); }
+    toggle.addEventListener('click', openMenu);
+    close.addEventListener('click', closeMenu);
+    overlay.addEventListener('click', closeMenu);
+
+    // Populate Day dropdown (1-31)
+    const daySelect = document.getElementById('dob_day');
+    for (let d = 1; d <= 31; d++) {
+      const opt = document.createElement('option');
+      opt.value = d; opt.textContent = d;
+      daySelect.appendChild(opt);
+    }
+
+    // Populate Year dropdown (current year -3 down to 1995)
+    const yearSelect = document.getElementById('dob_year');
+    const currentYear = new Date().getFullYear();
+    for (let y = currentYear - 3; y >= 1995; y--) {
+      const opt = document.createElement('option');
+      opt.value = y; opt.textContent = y;
+      yearSelect.appendChild(opt);
+    }
+
+    // Show selected photo filename
+    document.getElementById('photo').addEventListener('change', function() {
+      const nameEl = document.getElementById('photo-name');
+      nameEl.textContent = this.files.length > 0 ? this.files[0].name : 'No file chosen';
+    });
+
+    // Form submission
+    document.getElementById('applicationForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('applicationForm').style.display = 'none';
+      document.getElementById('successMsg').classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>

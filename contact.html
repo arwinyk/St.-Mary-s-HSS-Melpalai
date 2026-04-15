@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Contact Us | AKJ International School</title>
+  <meta name="description" content="Get in touch with AKJ International School. Contact us for admissions, campus tours, and general inquiries. Located in Thuckalay, Kanyakumari."/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#00236f",
+            "primary-container": "#1e3a8a",
+            "on-primary": "#ffffff",
+            "on-primary-container": "#90a8ff",
+            "primary-fixed": "#dce1ff",
+            "primary-fixed-dim": "#b6c4ff",
+            "on-primary-fixed": "#00164e",
+            "on-primary-fixed-variant": "#264191",
+            "secondary": "#855300",
+            "secondary-container": "#fea619",
+            "on-secondary": "#ffffff",
+            "on-secondary-container": "#684000",
+            "secondary-fixed": "#ffddb8",
+            "secondary-fixed-dim": "#ffb95f",
+            "on-secondary-fixed": "#2a1700",
+            "on-secondary-fixed-variant": "#653e00",
+            "tertiary": "#4b1c00",
+            "tertiary-container": "#6e2c00",
+            "on-tertiary": "#ffffff",
+            "on-tertiary-container": "#f39461",
+            "tertiary-fixed": "#ffdbcb",
+            "tertiary-fixed-dim": "#ffb691",
+            "on-tertiary-fixed": "#341100",
+            "on-tertiary-fixed-variant": "#773205",
+            "error": "#ba1a1a",
+            "error-container": "#ffdad6",
+            "on-error": "#ffffff",
+            "on-error-container": "#93000a",
+            "background": "#f7f9fb",
+            "on-background": "#191c1e",
+            "surface": "#f7f9fb",
+            "surface-dim": "#d8dadc",
+            "surface-bright": "#f7f9fb",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#f2f4f6",
+            "surface-container": "#eceef0",
+            "surface-container-high": "#e6e8ea",
+            "surface-container-highest": "#e0e3e5",
+            "surface-variant": "#e0e3e5",
+            "on-surface": "#191c1e",
+            "on-surface-variant": "#444651",
+            "outline": "#757682",
+            "outline-variant": "#c5c5d3",
+            "inverse-surface": "#2d3133",
+            "inverse-on-surface": "#eff1f3",
+            "inverse-primary": "#b6c4ff",
+            "surface-tint": "#4059aa",
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          fontFamily: {
+            "headline": ["Manrope"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24; }
+    .lift-on-hover { transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+    .lift-on-hover:hover { transform: translateY(-4px); }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee 30s linear infinite;
+    }
+    body { min-height: 100dvh; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)]">
+    <div class="max-w-7xl mx-auto px-6 md:px-8 flex items-center justify-between h-20">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="AKJ logo.png" alt="AKJ International School Logo" class="h-12 w-auto object-contain"/>
+      </a>
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="index.html">Home</a>
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="about.html">About</a>
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="academics.html">Academics</a>
+        <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="admissions.html">Admissions</a>
+        <a class="text-blue-900 border-b-2 border-amber-500 font-headline font-bold tracking-tight py-1" href="contact.html">Contact</a>
+      </nav>
+      <!-- CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a href="admissions.html" class="hidden md:inline-flex bg-primary text-white px-6 py-2.5 rounded-full font-bold text-sm shadow-md hover:shadow-lg lift-on-hover px-8">Apply Now</a>
+        <button id="menu-toggle" class="md:hidden p-2 text-blue-900" aria-label="Open menu">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-menu" class="fixed inset-y-0 left-0 w-80 z-[60] bg-white rounded-r-3xl shadow-2xl -translate-x-full" style="transition:transform 0.3s ease">
+    <div class="p-8">
+      <div class="flex items-center justify-between mb-10">
+        <span class="text-xl font-black text-blue-900 font-headline">AKJ International</span>
+        <button id="menu-close"><span class="material-symbols-outlined text-slate-500">close</span></button>
+      </div>
+      <nav class="space-y-2">
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="index.html"><span class="material-symbols-outlined">home</span> Home</a>
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="about.html"><span class="material-symbols-outlined">info</span> About</a>
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="academics.html"><span class="material-symbols-outlined">school</span> Academics</a>
+        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="admissions.html"><span class="material-symbols-outlined">edit_note</span> Admissions</a>
+        <a class="flex items-center gap-4 p-4 bg-blue-50 text-blue-900 rounded-full font-semibold" href="contact.html"><span class="material-symbols-outlined">mail</span> Contact</a>
+      </nav>
+      <a href="admissions.html" class="mt-8 block bg-gradient-to-r from-primary to-primary-container text-white text-center px-8 py-4 rounded-full font-bold shadow-lg">Apply Now</a>
+    </div>
+  </div>
+  <div id="menu-overlay" class="fixed inset-0 z-[55] bg-black/30 hidden"></div>
+
+  <main class="min-h-screen">
+    <!-- Hero -->
+    <section class="relative pt-12 md:pt-24 pb-12 md:pb-16 px-6 md:px-8 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+        <div class="lg:col-span-8">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-secondary-fixed text-secondary font-label text-xs font-bold tracking-widest uppercase mb-6">Connect With Us</span>
+          <h1 class="text-4xl md:text-7xl font-extrabold text-primary font-headline leading-[1.1] tracking-tight mb-8">
+            The Start of Your<br/>
+            <span class="text-secondary-container">Academic Journey</span>
+          </h1>
+          <p class="text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+            Whether you're a prospective parent, a community member, or a fellow educator, we're here to discuss how AKJ International can shape the future.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Info Bento Grid + Map -->
+    <section class="px-6 md:px-8 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6 mb-12 md:mb-24">
+      <!-- Quick Contact Cards -->
+      <div class="md:col-span-4 grid grid-cols-1 gap-6">
+        <div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl lift-on-hover transition-all duration-300 shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)] group">
+          <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-on-primary mb-6 group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined">call</span>
+          </div>
+          <h3 class="text-xl font-bold font-headline text-primary mb-2">Speak With Us</h3>
+          <p class="text-on-surface-variant mb-4 font-medium">Monday - Friday, 8am to 4pm</p>
+          <a class="text-lg font-bold text-secondary hover:underline" href="tel:+919952331328">+91 9952331328 | +91 8072590214</a>
+        </div>
+        <div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl lift-on-hover transition-all duration-300 shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)] group">
+          <div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container mb-6 group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined">mail</span>
+          </div>
+          <h3 class="text-xl font-bold font-headline text-primary mb-2">Email Inquiries</h3>
+          <p class="text-on-surface-variant mb-4 font-medium">General & Admissions</p>
+          <a class="text-base font-bold text-secondary hover:underline break-all" href="mailto:info@akjinternationalschool.info">info@akjinternationalschool.info</a>
+        </div>
+        <div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl lift-on-hover transition-all duration-300 shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)] group">
+          <div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined">location_on</span>
+          </div>
+          <h3 class="text-xl font-bold font-headline text-primary mb-2">Visit Our Campus</h3>
+          <address class="not-italic text-on-surface-variant text-sm leading-relaxed">Kumaracoil Junction,<br/>Thuckalay, Kanyakumari Dist,<br/>Tamil Nadu – 629 175</address>
+        </div>
+      </div>
+      <!-- Map -->
+      <div class="md:col-span-8 bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)] flex flex-col">
+        <div class="p-6 md:p-8 border-b border-outline-variant/15 flex flex-col sm:flex-row justify-between items-start sm:items-center bg-white gap-4">
+          <div>
+            <h3 class="text-xl font-bold font-headline text-primary">Campus Location</h3>
+            <p class="text-on-surface-variant font-medium">Kumaracoil Junction, Thuckalay</p>
+          </div>
+          <a class="flex items-center gap-2 text-secondary font-bold hover:gap-3 transition-all" href="https://maps.google.com/?q=Thuckalay+Kanyakumari" target="_blank">
+            <span>Get Directions</span>
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+        </div>
+        <div class="flex-grow bg-surface-container min-h-[350px] relative">
+          <div class="absolute inset-0 bg-slate-200">
+            <img class="w-full h-full object-cover opacity-80 mix-blend-multiply" alt="Stylized map of Kumaracoil Junction Thuckalay area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcSmthWdPpYicKtO74oAH2Tt1-rK683w9Mm2dtiyQRy-dT08c72K2KwsCozfDmUoW2rGhMrLPywzAleNP2GaBv5U2HRoVhL9mBvBNCR0lxke4x9zbydO7i3rNvy0RkipqaKJyoQTQgciPgDcJyIYVc2QhNu19mms0wv9U8ABgbkgcV-rdcKSvW-NZZZkaizwNI0tpUsMEiRtHTov0dZBIUKkJ-w1izwkWIc34ULQNl5shqTlhI-5DNjgQTPw5AF1k_AkoB8zYRhuY"/>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+              <div class="relative">
+                <div class="w-12 h-12 bg-primary rounded-full animate-ping absolute inset-0 opacity-20"></div>
+                <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-on-primary shadow-xl relative z-10">
+                  <span class="material-symbols-outlined">school</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="mt-8 px-6 md:px-8 max-w-7xl mx-auto mb-16 md:mb-20">
+      <div class="bg-primary rounded-xl overflow-hidden flex flex-col lg:flex-row shadow-2xl">
+        <!-- Left Panel -->
+        <div class="lg:w-1/2 p-8 md:p-12 lg:p-20 flex flex-col justify-center text-on-primary">
+          <h2 class="text-4xl lg:text-5xl font-extrabold font-headline mb-8 tracking-tight">Send us a<br/><span class="text-secondary-container">direct message</span></h2>
+          <p class="text-blue-100 text-lg leading-relaxed mb-12 opacity-80">Have a specific question? Fill out the form and our admissions team will get back to you within 24 hours.</p>
+          <div class="space-y-6">
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-blue-800/50 flex items-center justify-center">
+                <span class="material-symbols-outlined text-sm text-white">done_all</span>
+              </div>
+              <span class="font-medium">Direct Admission Portal</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-blue-800/50 flex items-center justify-center">
+                <span class="material-symbols-outlined text-sm text-white">done_all</span>
+              </div>
+              <span class="font-medium">Curriculum Overview Requests</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-blue-800/50 flex items-center justify-center">
+                <span class="material-symbols-outlined text-sm text-white">done_all</span>
+              </div>
+              <span class="font-medium">Campus Tour Booking</span>
+            </div>
+          </div>
+        </div>
+        <!-- Right Form Panel -->
+        <div class="lg:w-1/2 bg-white p-8 md:p-12 lg:p-20">
+          <form id="contactForm" class="space-y-8">
+            <div class="relative group">
+              <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Full Name</label>
+              <input class="w-full bg-transparent border-b-2 border-surface-container-highest py-3 focus:outline-none focus:border-primary focus:bg-surface-container-low transition-all duration-300" placeholder="Enter your full name" type="text" required/>
+            </div>
+            <div class="relative group">
+              <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Email Address</label>
+              <input class="w-full bg-transparent border-b-2 border-surface-container-highest py-3 focus:outline-none focus:border-primary focus:bg-surface-container-low transition-all duration-300" placeholder="name@example.com" type="email" required/>
+            </div>
+            <div class="relative group">
+              <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Phone Number</label>
+              <input class="w-full bg-transparent border-b-2 border-surface-container-highest py-3 focus:outline-none focus:border-primary focus:bg-surface-container-low transition-all duration-300" placeholder="+91 XXXXX XXXXX" type="tel"/>
+            </div>
+            <div class="relative group">
+              <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Your Message</label>
+              <textarea class="w-full bg-transparent border-b-2 border-surface-container-highest py-3 focus:outline-none focus:border-primary focus:bg-surface-container-low transition-all duration-300 resize-none" placeholder="Tell us how we can help..." rows="4" required></textarea>
+            </div>
+            <button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary py-5 rounded-full font-bold text-lg lift-on-hover shadow-lg transition-all flex items-center justify-center gap-3" type="submit">
+              <span>Send Message</span>
+              <span class="material-symbols-outlined">send</span>
+            </button>
+          </form>
+          <div id="contactSuccess" class="hidden text-center py-10">
+            <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="material-symbols-outlined text-green-600 text-3xl" style="font-variation-settings:'FILL' 1">check_circle</span>
+            </div>
+            <h3 class="font-headline text-2xl font-bold text-primary mb-2">Message Sent!</h3>
+            <p class="text-on-surface-variant">We'll get back to you within 24 hours. Thank you!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 px-6 md:px-8 max-w-5xl mx-auto mb-20">
+      <div class="text-center mb-12">
+        <h2 class="font-headline text-4xl font-extrabold text-primary mb-4">Frequently Asked Questions</h2>
+        <p class="text-on-surface-variant">Quick answers to commonly asked inquiries.</p>
+      </div>
+      <div class="space-y-4" id="faq-list">
+        <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/10 overflow-hidden">
+          <button class="faq-btn w-full text-left p-6 flex items-center justify-between font-headline font-bold text-primary">
+            What is the admission process?
+            <span class="material-symbols-outlined transition-transform faq-icon">expand_more</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-on-surface-variant leading-relaxed">
+            The admission process involves submitting the online application form, providing academic transcripts, recommendation letters, and passport photographs. After document review, shortlisted candidates are invited for an assessment and parent interview.
+          </div>
+        </div>
+        <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/10 overflow-hidden">
+          <button class="faq-btn w-full text-left p-6 flex items-center justify-between font-headline font-bold text-primary">
+            Are scholarships available?
+            <span class="material-symbols-outlined transition-transform faq-icon">expand_more</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-on-surface-variant leading-relaxed">
+            Yes, AKJ International School offers merit-based and need-based scholarships. Scholarships are awarded based on academic performance, extracurricular achievements, and financial need assessments.
+          </div>
+        </div>
+        <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/10 overflow-hidden">
+          <button class="faq-btn w-full text-left p-6 flex items-center justify-between font-headline font-bold text-primary">
+            What age groups does AKJ accept?
+            <span class="material-symbols-outlined transition-transform faq-icon">expand_more</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-on-surface-variant leading-relaxed">
+            We welcome students from Pre-Kindergarten (ages 3-4) through Grade 12 (ages 17-18), offering a complete K-12 education journey within a single institution.
+          </div>
+        </div>
+        <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/10 overflow-hidden">
+          <button class="faq-btn w-full text-left p-6 flex items-center justify-between font-headline font-bold text-primary">
+            Is there a virtual tour option?
+            <span class="material-symbols-outlined transition-transform faq-icon">expand_more</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-on-surface-variant leading-relaxed">
+            Absolutely! We offer virtual campus tours for families who cannot visit in person. Please use the contact form above or call our admissions office to schedule a personalized virtual walkthrough.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-slate-50 w-full rounded-t-[3rem] mt-12">
+    <div class="max-w-7xl mx-auto py-16 px-6 md:px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+      <div class="md:col-span-1">
+        <span class="font-headline font-black text-2xl text-blue-900 mb-6 block uppercase tracking-tighter">AKJ International</span>
+        <p class="text-slate-500 text-sm leading-relaxed mb-6">Nurturing Minds, Building Futures. We offer quality education, fun filled and engaging to empower young minds.</p>
+        <div class="flex flex-col gap-3">
+          <a href="mailto:info@akjinternationalschool.info" class="flex items-center gap-2 text-slate-600 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-sm">mail</span>
+            <span class="text-sm">info@akjinternationalschool.info</span>
+          </a>
+          <a href="tel:+919952331328" class="flex items-center gap-2 text-slate-600 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-sm">call</span>
+            <span class="text-sm">+91 9952331328 | +91 8072590214</span>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-bold text-blue-900 mb-6 uppercase text-xs tracking-widest">Quick Links</h4>
+        <ul class="space-y-4">
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="index.html">Home</a></li>
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="academics.html">Academics</a></li>
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="admissions.html">Admissions</a></li>
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-blue-900 mb-6 uppercase text-xs tracking-widest">Legal</h4>
+        <ul class="space-y-4">
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="#">Privacy Policy</a></li>
+          <li><a class="text-slate-600 text-sm hover:text-blue-700 underline transition-all" href="#">Terms of Service</a></li>
+        </ul>
+        <div class="mt-6">
+          <h4 class="font-bold text-blue-900 mb-4 uppercase text-xs tracking-widest">Visit Us</h4>
+          <address class="not-italic text-sm text-slate-600 leading-relaxed">Kumaracoil Junction,<br/>Thuckalay, Kanyakumari Dist,<br/>Tamil Nadu, India.</address>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-bold text-blue-900 mb-6 uppercase text-xs tracking-widest">Admissions</h4>
+        <a href="admissions.html" class="inline-block bg-primary text-white px-8 py-3 rounded-full font-bold text-sm shadow-md hover:shadow-lg transition-all">Submit Application</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 md:px-8 py-8 border-t border-outline-variant/10 text-center">
+      <p class="font-body text-sm leading-relaxed text-slate-500">© 2026 AKJ International School. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const close = document.getElementById('menu-close');
+    const menu = document.getElementById('mobile-menu');
+    const overlay = document.getElementById('menu-overlay');
+    function openMenu() { menu.classList.remove('-translate-x-full'); overlay.classList.remove('hidden'); }
+    function closeMenu() { menu.classList.add('-translate-x-full'); overlay.classList.add('hidden'); }
+    toggle.addEventListener('click', openMenu);
+    close.addEventListener('click', closeMenu);
+    overlay.addEventListener('click', closeMenu);
+
+    // Contact form
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      this.style.display = 'none';
+      document.getElementById('contactSuccess').classList.remove('hidden');
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const answer = this.nextElementSibling;
+        const icon = this.querySelector('.faq-icon');
+        const isOpen = !answer.classList.contains('hidden');
+        // Close all
+        document.querySelectorAll('.faq-answer').forEach(a => a.classList.add('hidden'));
+        document.querySelectorAll('.faq-icon').forEach(i => i.style.transform = '');
+        // Toggle current
+        if (!isOpen) {
+          answer.classList.remove('hidden');
+          icon.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
