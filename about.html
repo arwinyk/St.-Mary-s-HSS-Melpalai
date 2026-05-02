@@ -99,72 +99,87 @@
 <body class="bg-background text-on-background font-body">
 
   <!-- ===== NAVBAR ===== -->
-  <header class="sticky top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)]">
-    <div class="max-w-7xl mx-auto px-6 md:px-8 flex items-center justify-between h-20">
+  <nav class="sticky top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-slate-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
       <!-- Logo -->
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="AKJ logo.png" alt="AKJ International School Logo" class="h-12 w-auto object-contain"/>
+      <a href="index.html" class="flex items-center gap-2 md:gap-3">
+        <img src="AKJ logo.png" alt="AKJ International School Logo" class="h-8 md:h-12 w-auto object-contain"/>
+        <span class="hidden sm:block font-headline font-black text-blue-900 text-lg md:text-xl tracking-tighter">AKJ International</span>
       </a>
       <!-- Desktop Nav -->
-      <nav class="hidden md:flex items-center gap-8">
+      <div class="hidden md:flex items-center gap-6 lg:gap-8">
         <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="index.html">Home</a>
         <a class="text-blue-900 border-b-2 border-amber-500 font-headline font-bold tracking-tight py-1" href="about.html">About</a>
         <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="academics.html">Academics</a>
         <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="admissions.html">Admissions</a>
         <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="contact.html">Contact</a>
-      </nav>
+      </div>
       <!-- CTA + Mobile Menu Button -->
-      <div class="flex items-center gap-3">
-        <a href="admissions.html" class="hidden md:inline-flex bg-primary text-white px-6 py-2.5 rounded-full font-bold text-sm shadow-md hover:shadow-lg lift-on-hover">Apply Now</a>
-        <button id="menu-toggle" class="md:hidden p-2 text-blue-900" aria-label="Open menu">
-          <span class="material-symbols-outlined">menu</span>
+      <div class="flex items-center gap-2 md:gap-4">
+        <a href="admissions.html" class="bg-primary text-white px-4 md:px-6 py-2 md:py-2.5 rounded-full font-bold text-xs md:text-sm shadow-md hover:shadow-lg lift-on-hover">Apply Now</a>
+        <button id="menu-toggle" class="md:hidden p-2 text-blue-900 flex items-center justify-center" aria-label="Open menu">
+          <span class="material-symbols-outlined text-2xl">menu</span>
         </button>
       </div>
     </div>
-  </header>
+  </nav>
 
   <!-- Mobile Drawer -->
-  <div id="mobile-menu" class="fixed inset-y-0 left-0 w-80 z-[60] bg-white rounded-r-3xl shadow-2xl -translate-x-full" style="transition:transform 0.3s ease">
-    <div class="p-8">
-      <div class="flex items-center justify-between mb-10">
-        <span class="text-xl font-black text-blue-900 font-headline">AKJ International</span>
-        <button id="menu-close"><span class="material-symbols-outlined text-slate-500">close</span></button>
+  <div id="mobile-menu" class="fixed inset-y-0 left-0 w-[280px] sm:w-80 z-[60] bg-white shadow-2xl transition-transform duration-300 ease-in-out -translate-x-full">
+    <div class="flex flex-col h-full">
+      <div class="p-6 border-b border-slate-50 flex items-center justify-between">
+        <span class="text-xl font-black text-blue-900 font-headline">AKJ School</span>
+        <button id="menu-close" class="p-2 text-slate-400 hover:text-blue-900 transition-colors" aria-label="Close menu">
+          <span class="material-symbols-outlined">close</span>
+        </button>
       </div>
-      <nav class="space-y-2">
-        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="index.html"><span class="material-symbols-outlined">home</span> Home</a>
-        <a class="flex items-center gap-4 p-4 bg-blue-50 text-blue-900 rounded-full font-semibold" href="about.html"><span class="material-symbols-outlined">info</span> About</a>
-        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="academics.html"><span class="material-symbols-outlined">school</span> Academics</a>
-        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="admissions.html"><span class="material-symbols-outlined">edit_note</span> Admissions</a>
-        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="contact.html"><span class="material-symbols-outlined">mail</span> Contact</a>
+      <nav class="flex-grow p-4 space-y-1 overflow-y-auto">
+        <a class="flex items-center gap-3 p-3 text-slate-600 font-semibold hover:bg-slate-50 rounded-xl transition-colors" href="index.html">
+          <span class="material-symbols-outlined text-xl">home</span> Home
+        </a>
+        <a class="flex items-center gap-3 p-3 bg-blue-50 text-blue-900 rounded-xl font-bold" href="about.html">
+          <span class="material-symbols-outlined text-xl">info</span> About
+        </a>
+        <a class="flex items-center gap-3 p-3 text-slate-600 font-semibold hover:bg-slate-50 rounded-xl transition-colors" href="academics.html">
+          <span class="material-symbols-outlined text-xl">school</span> Academics
+        </a>
+        <a class="flex items-center gap-3 p-3 text-slate-600 font-semibold hover:bg-slate-50 rounded-xl transition-colors" href="admissions.html">
+          <span class="material-symbols-outlined text-xl">edit_note</span> Admissions
+        </a>
+        <a class="flex items-center gap-3 p-3 text-slate-600 font-semibold hover:bg-slate-50 rounded-xl transition-colors" href="contact.html">
+          <span class="material-symbols-outlined text-xl">mail</span> Contact
+        </a>
       </nav>
-      <a href="admissions.html" class="mt-8 block bg-gradient-to-r from-primary to-primary-container text-white text-center px-8 py-4 rounded-full font-bold shadow-lg">Apply Now</a>
+      <div class="p-6 mt-auto border-t border-slate-50">
+        <a href="admissions.html" class="block w-full bg-primary text-white text-center py-4 rounded-xl font-bold shadow-lg shadow-primary/20">Apply Now</a>
+      </div>
     </div>
   </div>
-  <div id="menu-overlay" class="fixed inset-0 z-[55] bg-black/30 hidden"></div>
+  <div id="menu-overlay" class="fixed inset-0 z-[55] bg-black/40 backdrop-blur-sm hidden transition-opacity duration-300"></div>
 
-  <main class="max-w-7xl mx-auto px-6 md:px-8 pt-16">
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 md:pt-16 uppercase-none">
     <!-- Hero Section -->
-    <section class="relative mb-16 md:mb-32">
-      <div class="grid md:grid-cols-12 gap-8 md:gap-12 items-center">
-        <div class="md:col-span-7">
-          <span class="text-amber-600 font-bold tracking-[0.2em] uppercase mb-4 block text-sm">About Our Institution</span>
-          <h1 class="text-4xl md:text-6xl font-headline font-extrabold text-primary leading-tight tracking-tight mb-8">
+    <section class="relative mb-12 md:mb-32">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center text-pretty">
+        <div class="md:col-span-7 order-2 md:order-1">
+          <span class="text-amber-600 font-bold tracking-[0.2em] uppercase mb-4 block text-xs md:text-sm">About Our Institution</span>
+          <h1 class="text-3xl sm:text-4xl md:text-6xl font-headline font-extrabold text-primary leading-tight tracking-tight mb-6 md:mb-8">
             The Scholastic Horizon<br/>Starts Here.
           </h1>
-          <p class="text-slate-600 max-w-xl leading-relaxed mb-10 text-lg">
+          <p class="text-slate-600 max-w-xl leading-relaxed mb-8 md:mb-10 text-base md:text-lg">
             Founded on the principles of academic rigor and empathetic leadership, AKJ International School serves as a beacon of modern education. We blend traditional values with futuristic methodologies to prepare students for a globalized world.
           </p>
-          <a href="academics.html" class="inline-block bg-gradient-to-r from-primary to-primary-container text-white px-8 py-4 rounded-full font-semibold shadow-lg lift-on-hover transition-all">
+          <a href="academics.html" class="inline-block bg-primary text-white px-8 py-4 rounded-full font-semibold shadow-lg lift-on-hover transition-all">
             Explore Curriculum
           </a>
         </div>
-        <div class="md:col-span-5 relative">
-          <div class="rounded-xl overflow-hidden shadow-2xl rotate-1 md:rotate-3 transform hover:rotate-0 transition-transform duration-500">
-            <img alt="AKJ School Architecture" class="w-full h-[300px] md:h-[500px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHRYGvIhtPh6p7P0u2aEAQb4fWry_IiX7KlC2gDdXRXdyXAIL2jvNeaSpOeX9wp9nWeqqP-TTV_6Ol1VHce3GamlGF42Yv1wtiDQKrRLwtPSwS_eM-vbcbNlNVfhbWbsKKCNyl9Ypl64iVm855NrdlE4I48fm1RRy8QS9fwlT6dAVVS85gmcVDSG5wX-iSIDJrmxm-1vvc3clEOfujlikiSYjdNvZdGRDnkC4kYrTP6ma2Vh_WP2CISqP5PhJiuCr8qlPY0bET3qA"/>
+        <div class="md:col-span-5 order-1 md:order-2 relative">
+          <div class="rounded-2xl overflow-hidden shadow-2xl transition-transform duration-500">
+            <img alt="AKJ School Architecture" class="w-full h-[250px] sm:h-[350px] md:h-[500px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHRYGvIhtPh6p7P0u2aEAQb4fWry_IiX7KlC2gDdXRXdyXAIL2jvNeaSpOeX9wp9nWeqqP-TTV_6Ol1VHce3GamlGF42Yv1wtiDQKrRLwtPSwS_eM-vbcbNlNVfhbWbsKKCNyl9Ypl64iVm855NrdlE4I48fm1RRy8QS9fwlT6dAVVS85gmcVDSG5wX-iSIDJrmxm-1vvc3clEOfujlikiSYjdNvZdGRDnkC4kYrTP6ma2Vh_WP2CISqP5PhJiuCr8qlPY0bET3qA"/>
           </div>
-          <div class="absolute -bottom-10 -left-10 bg-secondary-container p-8 rounded-xl shadow-xl hidden md:block">
-            <div class="text-4xl font-headline font-black text-primary">25+</div>
-            <div class="text-sm font-label text-primary/80 uppercase tracking-tighter">Years of Excellence</div>
+          <div class="absolute -bottom-6 -right-6 md:-bottom-10 md:-left-10 bg-secondary-container p-6 md:p-8 rounded-xl shadow-xl z-10 scale-75 md:scale-100">
+            <div class="text-3xl md:text-4xl font-headline font-black text-primary">25+</div>
+            <div class="text-[10px] md:text-sm font-label text-primary/80 uppercase tracking-tighter">Years of Excellence</div>
           </div>
         </div>
       </div>

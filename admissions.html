@@ -96,71 +96,87 @@
 <body class="bg-background text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
 
   <!-- ===== NAVBAR ===== -->
-  <header class="sticky top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)]">
-    <div class="max-w-7xl mx-auto px-6 md:px-8 flex items-center justify-between h-20">
+  <!-- ===== NAVBAR ===== -->
+  <nav class="sticky top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-slate-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
       <!-- Logo -->
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="AKJ logo.png" alt="AKJ International School Logo" class="h-12 w-auto object-contain"/>
+      <a href="index.html" class="flex items-center gap-2 md:gap-3">
+        <img src="AKJ logo.png" alt="AKJ International School Logo" class="h-8 md:h-12 w-auto object-contain"/>
+        <span class="hidden sm:block font-headline font-black text-blue-900 text-lg md:text-xl tracking-tighter">AKJ International</span>
       </a>
       <!-- Desktop Nav -->
-      <nav class="hidden md:flex items-center gap-8">
+      <div class="hidden md:flex items-center gap-6 lg:gap-8">
         <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="index.html">Home</a>
         <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="about.html">About</a>
         <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="academics.html">Academics</a>
         <a class="text-blue-900 border-b-2 border-amber-500 font-headline font-bold tracking-tight py-1" href="admissions.html">Admissions</a>
         <a class="text-slate-600 font-medium hover:text-amber-600 transition-colors duration-300" href="contact.html">Contact</a>
-      </nav>
+      </div>
       <!-- CTA + Mobile Menu Button -->
-      <div class="flex items-center gap-3">
-        <a href="admissions.html" class="hidden md:inline-flex bg-primary text-white px-6 py-2.5 rounded-full font-bold text-sm shadow-md hover:shadow-lg lift-on-hover px-8">Apply Now</a>
-        <button id="menu-toggle" class="md:hidden p-2 text-blue-900" aria-label="Open menu">
-          <span class="material-symbols-outlined">menu</span>
+      <div class="flex items-center gap-2 md:gap-4">
+        <a href="admissions.html" class="bg-primary text-white px-4 md:px-6 py-2 md:py-2.5 rounded-full font-bold text-xs md:text-sm shadow-md hover:shadow-lg lift-on-hover">Apply Now</a>
+        <button id="menu-toggle" class="md:hidden p-2 text-blue-900 flex items-center justify-center" aria-label="Open menu">
+          <span class="material-symbols-outlined text-2xl">menu</span>
         </button>
       </div>
     </div>
-  </header>
+  </nav>
 
   <!-- Mobile Drawer -->
-  <div id="mobile-menu" class="fixed inset-y-0 left-0 w-80 z-[60] bg-white rounded-r-3xl shadow-2xl -translate-x-full" style="transition:transform 0.3s ease">
-    <div class="p-8">
-      <div class="flex items-center justify-between mb-10">
-        <span class="text-xl font-black text-blue-900 font-headline">AKJ International</span>
-        <button id="menu-close"><span class="material-symbols-outlined text-slate-500">close</span></button>
+  <div id="mobile-menu" class="fixed inset-y-0 left-0 w-[280px] sm:w-80 z-[60] bg-white shadow-2xl transition-transform duration-300 ease-in-out -translate-x-full">
+    <div class="flex flex-col h-full">
+      <div class="p-6 border-b border-slate-50 flex items-center justify-between">
+        <span class="text-xl font-black text-blue-900 font-headline">AKJ School</span>
+        <button id="menu-close" class="p-2 text-slate-400 hover:text-blue-900 transition-colors" aria-label="Close menu">
+          <span class="material-symbols-outlined">close</span>
+        </button>
       </div>
-      <nav class="space-y-2">
-        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="index.html"><span class="material-symbols-outlined">home</span> Home</a>
-        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="about.html"><span class="material-symbols-outlined">info</span> About</a>
-        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="academics.html"><span class="material-symbols-outlined">school</span> Academics</a>
-        <a class="flex items-center gap-4 p-4 bg-blue-50 text-blue-900 rounded-full font-semibold" href="admissions.html"><span class="material-symbols-outlined">edit_note</span> Admissions</a>
-        <a class="flex items-center gap-4 p-4 text-slate-500 hover:bg-slate-100 rounded-full font-semibold transition-colors" href="contact.html"><span class="material-symbols-outlined">mail</span> Contact</a>
+      <nav class="flex-grow p-4 space-y-1 overflow-y-auto">
+        <a class="flex items-center gap-3 p-3 text-slate-600 font-semibold hover:bg-slate-50 rounded-xl transition-colors" href="index.html">
+          <span class="material-symbols-outlined text-xl">home</span> Home
+        </a>
+        <a class="flex items-center gap-3 p-3 text-slate-600 font-semibold hover:bg-slate-50 rounded-xl transition-colors" href="about.html">
+          <span class="material-symbols-outlined text-xl">info</span> About
+        </a>
+        <a class="flex items-center gap-3 p-3 text-slate-600 font-semibold hover:bg-slate-50 rounded-xl transition-colors" href="academics.html">
+          <span class="material-symbols-outlined text-xl">school</span> Academics
+        </a>
+        <a class="flex items-center gap-3 p-3 bg-blue-50 text-blue-900 rounded-xl font-bold" href="admissions.html">
+          <span class="material-symbols-outlined text-xl">edit_note</span> Admissions
+        </a>
+        <a class="flex items-center gap-3 p-3 text-slate-600 font-semibold hover:bg-slate-50 rounded-xl transition-colors" href="contact.html">
+          <span class="material-symbols-outlined text-xl">mail</span> Contact
+        </a>
       </nav>
-      <a href="admissions.html" class="mt-8 block bg-gradient-to-r from-primary to-primary-container text-white text-center px-8 py-4 rounded-full font-bold shadow-lg">Apply Now</a>
+      <div class="p-6 mt-auto border-t border-slate-50">
+        <a href="admissions.html" class="block w-full bg-primary text-white text-center py-4 rounded-xl font-bold shadow-lg shadow-primary/20">Apply Now</a>
+      </div>
     </div>
   </div>
-  <div id="menu-overlay" class="fixed inset-0 z-[55] bg-black/30 hidden"></div>
+  <div id="menu-overlay" class="fixed inset-0 z-[55] bg-black/40 backdrop-blur-sm hidden transition-opacity duration-300"></div>
 
   <main class="relative">
     <!-- Hero Section -->
-    <section class="relative aspect-video md:aspect-auto md:min-h-[620px] flex items-start overflow-hidden">
+    <section class="relative aspect-[16/10] md:aspect-auto md:min-h-[620px] flex items-start overflow-hidden">
       <div class="absolute inset-0 z-0 bg-[#00133b]">
         <!-- Video plays clean — no blur, no brightness filter -->
-        <video autoplay loop muted playsinline class="w-full h-full object-contain md:object-cover" aria-hidden="true">
+        <video autoplay loop muted playsinline class="w-full h-full object-cover" aria-hidden="true">
           <source src="admission.mp4" type="video/mp4"/>
         </video>
         <!-- Top-only gradient: dark top (page text readable) → transparent bottom (video text visible) -->
-        <div class="absolute inset-0" style="background: linear-gradient(to bottom, rgba(0,23,71,0.96) 0%, rgba(0,23,71,0.7) 40%, rgba(0,23,71,0.1) 75%, rgba(0,0,0,0) 100%);"></div>
+        <div class="absolute inset-0" style="background: linear-gradient(to bottom, rgba(0,23,71,0.95) 0%, rgba(0,23,71,0.6) 40%, rgba(0,23,71,0.1) 75%, rgba(0,0,0,0) 100%);"></div>
       </div>
       <!-- Page text sits at top of section, centered above video text -->
-      <div class="max-w-7xl mx-auto px-6 md:px-8 relative z-10 w-full pt-10 md:pt-32 pb-12 md:pb-16 flex flex-col items-center text-center">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full pt-8 md:pt-32 pb-12 md:pb-16 flex flex-col items-center text-center">
         <div class="max-w-2xl">
-          <h1 class="font-headline text-4xl md:text-5xl font-extrabold text-white leading-tight tracking-tighter mb-4">Admissions</h1>
+          <h1 class="font-headline text-3xl md:text-5xl font-extrabold text-white leading-tight tracking-tighter mb-4">Admissions</h1>
         </div>
       </div>
     </section>
 
     <!-- Info Bento Grid -->
-    <section class="max-w-7xl mx-auto px-6 md:px-8 -mt-12 md:-mt-24 relative z-20">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 md:-mt-24 relative z-20">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
         <!-- Deadlines -->
         <div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-[0_20px_50px_-12px_rgba(0,35,111,0.08)] hover:-translate-y-1 transition-all duration-300">
           <div class="w-12 h-12 bg-primary-fixed rounded-xl flex items-center justify-center mb-6 text-primary">
@@ -360,14 +376,14 @@
         <div class="w-full md:w-1/2 md:pl-16">
           <h2 class="font-headline text-4xl md:text-5xl font-extrabold text-primary mb-8 tracking-tighter leading-tight">Beyond the<br/>Classroom.</h2>
           <p class="text-on-surface-variant text-lg leading-relaxed mb-8">At AKJ International, we believe education is a holistic journey. From world-class athletics to state-of-the-art creative arts facilities, our campus is a thriving ecosystem designed to discover and nurture every student's unique potential.</p>
-          <div class="grid grid-cols-2 gap-4">
-            <div class="p-6 bg-surface-container rounded-xl">
-              <h5 class="text-primary font-bold text-3xl mb-1 tracking-tighter">40+</h5>
-              <p class="text-[0.7rem] uppercase font-bold text-on-surface-variant tracking-widest">Co-Curriculars</p>
+          <div class="grid grid-cols-2 gap-3 sm:gap-4">
+            <div class="p-4 sm:p-6 bg-surface-container rounded-xl flex flex-col justify-center">
+              <h5 class="text-primary font-bold text-2xl sm:text-3xl mb-1 tracking-tighter">40+</h5>
+              <p class="text-[0.65rem] sm:text-[0.7rem] uppercase font-bold text-on-surface-variant tracking-wider sm:tracking-widest">Co-Curriculars</p>
             </div>
-            <div class="p-6 bg-surface-container rounded-xl">
-              <h5 class="text-primary font-bold text-3xl mb-1 tracking-tighter">12:1</h5>
-              <p class="text-[0.7rem] uppercase font-bold text-on-surface-variant tracking-widest">Student Ratio</p>
+            <div class="p-4 sm:p-6 bg-surface-container rounded-xl flex flex-col justify-center">
+              <h5 class="text-primary font-bold text-2xl sm:text-3xl mb-1 tracking-tighter">12:1</h5>
+              <p class="text-[0.65rem] sm:text-[0.7rem] uppercase font-bold text-on-surface-variant tracking-wider sm:tracking-widest">Student Ratio</p>
             </div>
           </div>
         </div>
@@ -420,7 +436,27 @@
     </div>
   </footer>
 
-  <script>
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-app.js";
+    import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
+
+    // Your web app's Firebase configuration
+    const firebaseConfig = {
+      apiKey: "AIzaSyA70Q0x3PjaNFwkvhtFjpKyoF_zMSr3bs4",
+      authDomain: "ajk-school-website.firebaseapp.com",
+      projectId: "ajk-school-website",
+      storageBucket: "ajk-school-website.firebasestorage.app",
+      messagingSenderId: "545739998981",
+      appId: "1:545739998981:web:6ac1dbec20e2931d42d96c"
+    };
+
+    let app, db;
+    // Initialize Firebase
+    if (firebaseConfig.apiKey !== "YOUR_API_KEY") {
+      app = initializeApp(firebaseConfig);
+      db = getFirestore(app);
+    }
+
     const toggle = document.getElementById('menu-toggle');
     const close = document.getElementById('menu-close');
     const menu = document.getElementById('mobile-menu');
@@ -455,10 +491,55 @@
     });
 
     // Form submission
-    document.getElementById('applicationForm').addEventListener('submit', function(e) {
+    document.getElementById('applicationForm').addEventListener('submit', async function(e) {
       e.preventDefault();
-      document.getElementById('applicationForm').style.display = 'none';
-      document.getElementById('successMsg').classList.remove('hidden');
+      
+      const submitBtn = this.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn.innerHTML;
+      submitBtn.innerHTML = '<span>Sending...</span><span class="material-symbols-outlined animate-spin">refresh</span>';
+      submitBtn.disabled = true;
+
+      const firstName = document.getElementById('first_name').value;
+      const lastName = document.getElementById('last_name').value;
+      const email = document.getElementById('email').value;
+      const phone = document.getElementById('phone').value;
+      const dobDay = document.getElementById('dob_day').value;
+      const dobMonth = document.getElementById('dob_month').value;
+      const dobYear = document.getElementById('dob_year').value;
+      const grade = document.getElementById('grade').value;
+      const address = document.getElementById('address').value;
+      
+      const photoInput = document.getElementById('photo');
+      const photoName = photoInput.files.length > 0 ? photoInput.files[0].name : '';
+
+      if (!db) {
+        alert("Firebase is not configured! Please check your code.");
+        submitBtn.innerHTML = originalBtnText;
+        submitBtn.disabled = false;
+        return;
+      }
+
+      try {
+        await addDoc(collection(db, "admissions"), {
+          firstName: firstName,
+          lastName: lastName,
+          email: email,
+          phone: phone,
+          dob: `${dobYear}-${dobMonth}-${dobDay}`,
+          grade: grade,
+          address: address,
+          photoFileName: photoName,
+          createdAt: serverTimestamp()
+        });
+
+        document.getElementById('applicationForm').style.display = 'none';
+        document.getElementById('successMsg').classList.remove('hidden');
+      } catch (error) {
+        console.error("Error adding document: ", error);
+        alert("There was an error sending your application. Please check your Firebase Security Rules (allow write: if true;) or try again later.");
+        submitBtn.innerHTML = originalBtnText;
+        submitBtn.disabled = false;
+      }
     });
   </script>
 </body>
